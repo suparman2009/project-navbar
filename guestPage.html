@@ -1,0 +1,167 @@
+<head>
+<title>guestPage</title>
+</head>
+<style>
+.d-flex {
+	display: flex;
+	margin-right: auto;
+	margin-left: auto;
+	justify-content: center;
+}
+ 
+ .card {
+     width: 200px;
+	 border: 1px solid grey;
+	 box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+	 background-color: white;
+	 overflow: hidden;
+	 margin: 5px;
+	 text-align: center;
+	 height: 250px;
+	 padding: 20px;
+ }
+ 
+ .card-img {
+     width:100px;
+	 height:100px;
+	 object-fit: cover;
+	 border-radius: 200%;
+ }
+ 
+ .card-subtitle p {
+     font-size: 18px;
+	 color: grey;
+ }
+ 
+ .card-title {
+     font-size: 18px;
+	 color: black;
+ }
+ 
+ .card-btn {
+	height: 30px;
+	width: 120px;
+	background-color: blue;
+	color: white;
+	text-decoration: none;
+	border: none;
+	border-radius: 5px;
+ }
+ 
+ .card-btn a {
+	color: white;
+	text-decoration: none;
+ }
+ 
+ .navbar{
+	position:flex;
+	top:0;
+	width:100%
+	heigth:60px;
+	background:#222;
+	color:white;
+	display:flex;
+	align-items:center;
+	padding:0 25px;
+	box-sizing:border-box;
+	z-index:1000;
+	justify-content: center;
+  }
+	.nav-links{ 
+	list-style:none;
+	display:flex;
+	gap:25px;
+	margin-right: left	;
+  }
+	.nav-links li a{
+	color:#ddd;
+	teks-decoration:none;
+	font-size:16px;
+	transition:0.3s;
+	margin-right: auto;
+	
+	background-color:white;
+    color:#007bff;
+    padding:10px 20px;
+    text-decoration:none;
+    font-weight:bold;
+   border-radius:5px;
+  }
+	#content{
+	padding:80px 100px;
+  }
+	.logo{
+	color:white;
+	font-size:20px;
+	font-weigth:bold;
+	margin-right: auto;
+	
+	background-color:grey;
+	border-radius:50px;
+	padding:10px;
+  }
+	section{
+	background: linear-gradient(#067af9,#291ce3);
+	color:white;
+	text-align:center;
+	padding:60px 20px;
+  } 
+ .link-hero{
+  background-color:white;
+  color:#007bff;
+  padding:10px 20px;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:5px;
+ }
+ .link-hero:hover{
+   background-color:#0056b3;
+   color:white;
+ } 
+ .nav-links li a:hover{
+	 background-color:#0056b3;
+     color:white;
+ } 
+ 
+</style>
+<body>
+	<nav class="navbar">
+	<div class="logo">
+	MAS
+	</div>
+	<ul class="nav-links">
+	<li><a href="file:///C:/Users/USER/htmlsemantic/lthannavbar.html">Beranda</a></li>
+	<li><a href="file:///C:/Users/USER/profilHTML/latihan1.html">Profilku</a></li>
+	<li><a href="#">Kontak</a></li>
+	<li><a href="#">Buku Tamu</a></li>
+	</ul>
+	</nav>
+
+<div class="d-flex">
+ <div class="card">
+  <img src="assets/gambar1.png" class="card-img">
+  <h3>M.Ari Suparman</h3>
+  <p class="card-subtitle">Data Analyst | UI/UX Design | Web Developer</p>
+  <button class="card-btn">
+   <a href="#">Lihat Portofolio</a>
+  </button>
+ </div>
+ <div class="card">
+  <img src="assets/gambar1.png" class="card-img">
+  <h3>M.Ari Suparman</h3>
+  <p class="card-subtitle">Data Analyst | UI/UX Design | Web Developer</p>
+  <button class="card-btn">
+  <a href="#">Lihat Portofolio</a>
+  </button>
+ </div>
+ <div class="card">
+  <img src="assets/gambar1.png" class="card-img">
+  <h3>M.Ari Suparman</h3>
+  <p class="card-subtitle">Data Analyst | UI/UX Design | Web Developer</p>
+  <button class="card-btn">
+   <a href="#">Lihat Portofolio</a>
+  </button>
+ </div>
+ </div>
+</body>
+</html>
